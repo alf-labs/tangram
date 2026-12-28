@@ -19,7 +19,7 @@ If you do not have Node.js installed, you can install it:
 installed on your system and switch easily between projects.
 NVM is sort of the "legacy original" node manager, and FNM is
 a newer implementation.
- 
+
 If you're using Linux, MacOS, or Windows via PowerShell or
 MSYS/Cygwin/Git Bash, consider using FNM.
 
@@ -55,12 +55,12 @@ $ nvm use
 
 Then install the required node packages once:
 ```shell
-$ npm install
+$ npm install --verbose
 ```
 
 To build and run the Dev profile:
 ```shell
-$ npm dev
+$ npm run dev
 ```
 
 The `dev` version uses the Vite shell.
